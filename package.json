@@ -1,0 +1,40 @@
+{
+  "name": "nft-launchpad",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generative NFT Collection Launchpad with Merkle allowlist",
+  "scripts": {
+    "clean": "hardhat clean",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:localhost": "hardhat run scripts/deploy.ts --network localhost",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "generate:merkle": "hardhat run scripts/generate-merkle.ts",
+    "upload:ipfs": "hardhat run scripts/upload-ipfs.ts"
+  },
+  "keywords": [
+    "nft",
+    "erc721",
+    "hardhat",
+    "merkle-tree",
+    "launchpad"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.29",
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.8.3"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.6.1",
+    "axios": "^1.11.0",
+    "dotenv": "^17.3.1",
+    "ethers": "^6.16.0",
+    "form-data": "^4.0.4",
+    "keccak256": "^1.0.6",
+    "merkletreejs": "^0.6.0"
+  }
+}
